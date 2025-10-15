@@ -1,0 +1,120 @@
+Skipping jazz.00054.wav: 
+Epoch 1: Train Loss: 2.151 | Train Acc: 24.18% | Val Acc: 32.67%
+Validation loss decreased (inf --> -32.666667). Saving model ...
+Epoch 2: Train Loss: 1.827 | Train Acc: 38.91% | Val Acc: 45.33%
+Validation loss decreased (-32.666667 --> -45.333333). Saving model ...
+Epoch 3: Train Loss: 1.634 | Train Acc: 49.93% | Val Acc: 51.33%
+Validation loss decreased (-45.333333 --> -51.333333). Saving model ...
+Epoch 4: Train Loss: 1.556 | Train Acc: 54.79% | Val Acc: 49.33%
+EarlyStopping counter: 1 out of 20
+Epoch 5: Train Loss: 1.460 | Train Acc: 60.23% | Val Acc: 51.33%
+Validation loss decreased (-51.333333 --> -51.333333). Saving model ...
+Epoch 6: Train Loss: 1.355 | Train Acc: 63.66% | Val Acc: 51.33%
+Validation loss decreased (-51.333333 --> -51.333333). Saving model ...
+Epoch 7: Train Loss: 1.306 | Train Acc: 67.95% | Val Acc: 52.67%
+Validation loss decreased (-51.333333 --> -52.666667). Saving model ...
+Epoch 8: Train Loss: 1.296 | Train Acc: 66.95% | Val Acc: 49.33%
+EarlyStopping counter: 1 out of 20
+Epoch 9: Train Loss: 1.194 | Train Acc: 74.25% | Val Acc: 53.33%
+Validation loss decreased (-52.666667 --> -53.333333). Saving model ...
+Epoch 10: Train Loss: 1.205 | Train Acc: 72.39% | Val Acc: 59.33%
+Validation loss decreased (-53.333333 --> -59.333333). Saving model ...
+Epoch 11: Train Loss: 1.151 | Train Acc: 72.53% | Val Acc: 56.00%
+EarlyStopping counter: 1 out of 20
+Epoch 12: Train Loss: 1.103 | Train Acc: 76.82% | Val Acc: 52.00%
+EarlyStopping counter: 2 out of 20
+Epoch 13: Train Loss: 1.160 | Train Acc: 73.82% | Val Acc: 56.00%
+EarlyStopping counter: 3 out of 20
+Epoch 14: Train Loss: 1.068 | Train Acc: 76.97% | Val Acc: 51.33%
+EarlyStopping counter: 4 out of 20
+Epoch 15: Train Loss: 1.032 | Train Acc: 77.68% | Val Acc: 56.00%
+EarlyStopping counter: 5 out of 20
+Epoch 16: Train Loss: 1.011 | Train Acc: 81.69% | Val Acc: 60.00%
+Validation loss decreased (-59.333333 --> -60.000000). Saving model ...
+Epoch 17: Train Loss: 0.980 | Train Acc: 83.40% | Val Acc: 58.67%
+EarlyStopping counter: 1 out of 20
+Epoch 18: Train Loss: 0.979 | Train Acc: 81.40% | Val Acc: 59.33%
+EarlyStopping counter: 2 out of 20
+Epoch 19: Train Loss: 0.931 | Train Acc: 84.41% | Val Acc: 53.33%
+EarlyStopping counter: 3 out of 20
+Epoch 20: Train Loss: 0.938 | Train Acc: 83.69% | Val Acc: 60.00%
+Validation loss decreased (-60.000000 --> -60.000000). Saving model ...
+Epoch 21: Train Loss: 0.926 | Train Acc: 86.12% | Val Acc: 58.67%
+EarlyStopping counter: 1 out of 20
+Epoch 22: Train Loss: 0.909 | Train Acc: 85.12% | Val Acc: 60.67%
+Validation loss decreased (-60.000000 --> -60.666667). Saving model ...
+Epoch 23: Train Loss: 0.894 | Train Acc: 85.41% | Val Acc: 58.67%
+EarlyStopping counter: 1 out of 20
+Epoch 24: Train Loss: 0.872 | Train Acc: 85.12% | Val Acc: 56.00%
+EarlyStopping counter: 2 out of 20
+Epoch 25: Train Loss: 0.886 | Train Acc: 86.55% | Val Acc: 61.33%
+Validation loss decreased (-60.666667 --> -61.333333). Saving model ...
+Epoch 26: Train Loss: 0.839 | Train Acc: 89.13% | Val Acc: 61.33%
+Validation loss decreased (-61.333333 --> -61.333333). Saving model ...
+Epoch 27: Train Loss: 0.869 | Train Acc: 87.12% | Val Acc: 58.67%
+EarlyStopping counter: 1 out of 20
+Epoch 28: Train Loss: 0.862 | Train Acc: 87.27% | Val Acc: 58.67%
+EarlyStopping counter: 2 out of 20
+Epoch 29: Train Loss: 0.846 | Train Acc: 87.98% | Val Acc: 58.00%
+EarlyStopping counter: 3 out of 20
+Epoch 30: Train Loss: 0.816 | Train Acc: 89.56% | Val Acc: 60.00%
+EarlyStopping counter: 4 out of 20
+Epoch 31: Train Loss: 0.829 | Train Acc: 89.27% | Val Acc: 57.33%
+EarlyStopping counter: 5 out of 20
+Epoch 32: Train Loss: 0.855 | Train Acc: 87.41% | Val Acc: 60.00%
+EarlyStopping counter: 6 out of 20
+Epoch 33: Train Loss: 0.825 | Train Acc: 89.27% | Val Acc: 58.67%
+EarlyStopping counter: 7 out of 20
+Epoch 34: Train Loss: 0.779 | Train Acc: 89.70% | Val Acc: 58.00%
+EarlyStopping counter: 8 out of 20
+Epoch 35: Train Loss: 0.779 | Train Acc: 88.98% | Val Acc: 55.33%
+EarlyStopping counter: 9 out of 20
+Epoch 36: Train Loss: 0.748 | Train Acc: 92.13% | Val Acc: 57.33%
+EarlyStopping counter: 10 out of 20
+Epoch 37: Train Loss: 0.768 | Train Acc: 89.84% | Val Acc: 61.33%
+Validation loss decreased (-61.333333 --> -61.333333). Saving model ...
+Epoch 38: Train Loss: 0.729 | Train Acc: 93.13% | Val Acc: 65.33%
+Validation loss decreased (-61.333333 --> -65.333333). Saving model ...
+Epoch 39: Train Loss: 0.726 | Train Acc: 92.27% | Val Acc: 60.67%
+EarlyStopping counter: 1 out of 20
+Epoch 40: Train Loss: 0.680 | Train Acc: 95.57% | Val Acc: 55.33%
+EarlyStopping counter: 2 out of 20
+Epoch 41: Train Loss: 0.690 | Train Acc: 95.14% | Val Acc: 56.00%
+EarlyStopping counter: 3 out of 20
+Epoch 42: Train Loss: 0.688 | Train Acc: 94.99% | Val Acc: 64.00%
+EarlyStopping counter: 4 out of 20
+Epoch 43: Train Loss: 0.658 | Train Acc: 95.99% | Val Acc: 60.67%
+EarlyStopping counter: 5 out of 20
+Epoch 44: Train Loss: 0.709 | Train Acc: 93.71% | Val Acc: 58.67%
+EarlyStopping counter: 6 out of 20
+Epoch 45: Train Loss: 0.704 | Train Acc: 94.71% | Val Acc: 60.00%
+EarlyStopping counter: 7 out of 20
+Epoch 46: Train Loss: 0.675 | Train Acc: 94.42% | Val Acc: 56.67%
+EarlyStopping counter: 8 out of 20
+Epoch 47: Train Loss: 0.679 | Train Acc: 94.71% | Val Acc: 59.33%
+EarlyStopping counter: 9 out of 20
+Epoch 48: Train Loss: 0.694 | Train Acc: 94.99% | Val Acc: 58.67%
+EarlyStopping counter: 10 out of 20
+Epoch 49: Train Loss: 0.684 | Train Acc: 94.42% | Val Acc: 60.67%
+EarlyStopping counter: 11 out of 20
+Epoch 50: Train Loss: 0.641 | Train Acc: 96.71% | Val Acc: 63.33%
+EarlyStopping counter: 12 out of 20
+Epoch 51: Train Loss: 0.613 | Train Acc: 97.71% | Val Acc: 59.33%
+EarlyStopping counter: 13 out of 20
+Epoch 52: Train Loss: 0.653 | Train Acc: 96.28% | Val Acc: 60.00%
+EarlyStopping counter: 14 out of 20
+Epoch 53: Train Loss: 0.658 | Train Acc: 95.85% | Val Acc: 59.33%
+EarlyStopping counter: 15 out of 20
+Epoch 54: Train Loss: 0.623 | Train Acc: 97.85% | Val Acc: 59.33%
+EarlyStopping counter: 16 out of 20
+Epoch 55: Train Loss: 0.645 | Train Acc: 96.42% | Val Acc: 58.67%
+EarlyStopping counter: 17 out of 20
+Epoch 56: Train Loss: 0.652 | Train Acc: 96.42% | Val Acc: 59.33%
+EarlyStopping counter: 18 out of 20
+Epoch 57: Train Loss: 0.640 | Train Acc: 97.14% | Val Acc: 55.33%
+EarlyStopping counter: 19 out of 20
+Epoch 58: Train Loss: 0.621 | Train Acc: 97.28% | Val Acc: 59.33%
+EarlyStopping counter: 20 out of 20
+Early stopping triggered
+
+Final Test Accuracy: 66.00%
